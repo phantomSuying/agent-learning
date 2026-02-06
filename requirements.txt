@@ -1,0 +1,12 @@
+# LangChain 核心库
+langchain>=1.0.0,<2.0.0
+langchain-core>=1.0.0,<2.0.0
+
+# LangChain Classic - 包含部分移至经典包的组件（如 EnsembleRetriever）
+langchain-classic>=1.0.0
+
+# LangGraph - Agent 运行时
+langgraph>=1.0.0,<2.0.0
+
+# LangSmith - 可观测性平台（可选但推荐）
+langsmith>=0.2.0
